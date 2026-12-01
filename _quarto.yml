@@ -5,6 +5,7 @@ project:
   resources:
     - robots.txt
     - Carlos_Gallego-Moll_CV.pdf
+    - Gallego-Moll_JMP.pdf
 
 website:
   title: "Carlos Gallego-Moll | Economist"

@@ -6,11 +6,21 @@ toc-location: right
 toc-title: "On this page"
 ---
 
+## Job market paper
+
+::: {.pub}
+"[Public and Private Hospital Care in Catalan Elective Surgery: Average Differences and Patient-Level Heterogeneity](Gallego-Moll_JMP.pdf)". With Laia Maynou (UB). [PDF](Gallego-Moll_JMP.pdf)
+:::
+
+::: {.callout-note appearance="simple" collapse="true" title="Abstract"}
+We compare episode duration and 30-day readmission between public and private hospitals in publicly funded elective surgery in Catalonia, where referrals are assigned administratively and contracted providers are paid common unit prices. Using 99,666 procedures performed in 2011–2019, split into eight procedure-by-ownership cells, we combine risk-adjusted multilevel regression, logistic and balance-tuned boosted propensity-score matching, and causal forests, with inference clustered at the hospital, the level at which ownership is assigned. Seven of the eight duration contrasts are null. The eighth, prostatectomy in non-profit hospitals, falls from 57.8% under the logistic score to 18.6% under the boosted score and is indistinguishable from zero in the forest. The forests detect no patient-level heterogeneity. Readmission is underpowered except in for-profit prostatectomy, where risk is higher than in public hospitals. The null fits a regime of administrative referral at common prices. The pipeline is computationally cheap and, as the prostatectomy cell shows, catches estimates that hinge on the propensity specification, so it should be routine in health policy evaluation.
+:::
+
 ## Doctoral thesis
 
 *{{< var thesis_title >}}*
 
-PhD in Economics, Management and Organization, interuniversity programme of the Universidad Pública de Navarra (UPNA), the Universitat Autònoma de Barcelona (UAB) and the Universitat de les Illes Balears (UIB). Expected 2026.
+PhD in Economics, Management and Organization, interuniversity programme of the Universidad Pública de Navarra (UPNA), the Universitat Autònoma de Barcelona (UAB) and the Universitat de les Illes Balears (UIB). Expected February 2027.
 
 ::: {.callout-note appearance="simple" collapse="true" title="Abstract"}
 In a context of rising costs, health systems with universal coverage need to ground their decisions in evidence to secure efficiency, transparency and equity. Each decision aimed at improving the system calls for a specific analytical approach: description for monitoring, prediction for planning and counterfactual inference for intervention. Catalonia integrates the records of all its publicly funded providers, but these are very large and complex datasets, with hundreds of variables whose interactions are not known in advance and patients who respond differently to the same intervention. Machine learning is designed to handle structures of this kind. However, its application in the Spanish and Catalan setting has been scarce.
@@ -63,10 +73,6 @@ Most of this work sits in health economics and asks how contracts and ownership 
 
 ::: {.pub}
 "Models of Care for People Living with Multimorbidity in Primary Care Settings: A Scoping Review Protocol of Primary Health Care-Oriented Approaches". With the MM-SNS team. *Revise and resubmit.*
-:::
-
-::: {.pub}
-"Public and Private Hospital Care in Catalan Elective Surgery: Average Differences and Patient-Level Heterogeneity". With Laia Maynou (UB).
 :::
 
 ::: {.pub}
