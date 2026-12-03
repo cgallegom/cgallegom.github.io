@@ -10,11 +10,11 @@
 Mounier, N., Voller, B., Masoli, J. A. H., …, **Gallego-Moll, C.**, et al. (2026). [Genetics identifies obesity as a shared risk factor for co-occurring multiple long-term conditions](https://doi.org/10.1038/s43856-025-01347-y). *Communications Medicine*, 6(1), 67.
 :::
 
-### 2025
-
 ::: {.pub}
-**Gallego-Moll, C.**, Carrasco-Ribelles, L. A., Casajuana, M., Maynou, L., Arocena, P., Violán, C., & Zabaleta-del-Olmo, E. (2025). [Predicting Healthcare Utilization Outcomes With Artificial Intelligence: A Large Scoping Review](https://doi.org/10.1016/j.jval.2025.08.007). *Value in Health*.
+**Gallego-Moll, C.**, Carrasco-Ribelles, L. A., Casajuana, M., Maynou, L., Arocena, P., Violán, C., & Zabaleta-del-Olmo, E. (2026). [Predicting Healthcare Utilization Outcomes With Artificial Intelligence: A Large Scoping Review](https://doi.org/10.1016/j.jval.2025.08.007). *Value in Health*, 29(1), 159–171.
 :::
+
+### 2025
 
 ::: {.pub}
 Murrin, O., Mounier, N., Voller, B., …, **Gallego-Moll, C.**, et al. (2025). [A systematic analysis of the contribution of genetics to multimorbidity and comparisons with primary care data](https://doi.org/10.1016/j.ebiom.2025.105584). *eBioMedicine*, 113, 105584.
